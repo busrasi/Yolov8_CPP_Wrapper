@@ -1,0 +1,87 @@
+# CMake build trees and generated metadata
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/_build/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# C++ compiler, linker, and debugger outputs
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.gch
+*.dSYM/
+
+# Local IDE state
+.vs/
+*.suo
+*.vcxproj.user
+*.VC.db
+*.opendb
+ipch/
+/.vscode/settings.json
+/.vscode/c_cpp_properties.json
+/.idea/workspace.xml
+/.idea/shelf/
+*.iml
+/.cache/
+
+# Logs, editor backups, and temporary files
+/logs/
+*.log
+*.log.*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment files and public templates
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Downloaded and exported model weights
+/models/
+*.onnx
+*.onnx.data
+*.onnx_data
+*.torchscript
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.weights
+
+# Generated inference output directories
+/results/
+/output/
+/outputs/
+/runs/
